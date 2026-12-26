@@ -42,7 +42,7 @@ Nếu Python được cài ở nơi khác, thay đường dẫn trên bằng đ�
 .\.venv\Scripts\python.exe run.py demo
 ```
 
-Lệnh này chạy các ví dụ và phép kiểm tra đã chuẩn bị sẵn. Kết quả chính nằm trong `Doi_chieu`: các bảng CSV sáu tư thế, hình p0/p1, số liệu sai số và tệp JSON. `run.py` ghi log cạnh mã nguồn với tên `log_*.txt`. Lệnh có thể mất vài phút tùy máy.
+Lệnh này chạy các ví dụ và phép kiểm tra đã chuẩn bị sẵn. Các CSV và ảnh mới do lệnh tạo nằm ngay trong thư mục `3RRR`; `run.py` ghi log cạnh mã nguồn với tên `log_*.txt`. Thư mục `Doi_chieu` chứa các bảng và hình tham chiếu đã đóng gói sẵn. Lệnh có thể mất vài phút tùy máy.
 
 Đọc kết quả theo thứ tự:
 
