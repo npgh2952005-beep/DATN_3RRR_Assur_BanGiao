@@ -28,7 +28,7 @@ py -3.14 -m venv .venv
 .\.venv\Scripts\python.exe -m pip check
 ```
 
-Nếu `py` không được nhận diện, dùng đường dẫn Python 3.14 mặc định ở Windows:
+Nếu `py` không được nhận diện hoặc không khởi chạy được (ví dụ báo lỗi từ alias `WindowsApps`), dùng đường dẫn Python 3.14 mặc định ở Windows:
 
 ```powershell
 & "$env:LOCALAPPDATA\Python\pythoncore-3.14-64\python.exe" -m venv .venv
@@ -108,7 +108,7 @@ py -3.14 -m venv .venv
 .\.venv\Scripts\python.exe -m pip check
 ```
 
-Nếu máy không nhận `py`, dùng cùng cách thay thế đường dẫn `python.exe` ở mục 2.1.
+Nếu máy không nhận `py` hoặc `py` không khởi chạy được, dùng cùng cách thay thế đường dẫn `python.exe` ở mục 2.1.
 
 ### 3.2 Chạy một cấu hình
 
@@ -141,7 +141,7 @@ Chương trình dựng lại ví dụ Type III trong bài báo, so sánh nghiệ
 
 Chạy lệnh đầu đến khi PowerShell trả lại dấu nhắc. Script chạy tuần tự 120 bộ tham số và ghi `three120.csv` ở thư mục `Assur`. Lệnh thứ hai tổng hợp thời gian và sai số. Có thể mất nhiều thời gian; không mở CSV bằng Excel khi chương trình đang ghi.
 
-Trong `three120.csv`, các nhóm cột `old`, `rojas`, `direct` là ba cách giải; hậu tố `poly`, `roots`, `lift`, `total` là thời gian theo công đoạn; `real`, `candidates`, `poses` là số nghiệm theo từng giai đoạn; `residual` là sai số ràng buộc lớn nhất. `exact19=1` xác nhận 19 hệ số trùng tham chiếu chính xác. `err_old` và `err_rojas` đo độ lệch nghiệm sau khi ghép cặp với phương pháp direct.
+Trong `three120.csv`, các nhóm cột `old`, `rojas`, `direct` là ba cách giải; hậu tố `poly`, `roots`, `lift`, `total` là thời gian theo công đoạn; `real`, `candidates`, `poses` là số nghiệm theo từng giai đoạn; `residual` là sai số ràng buộc lớn nhất. `exact19=1` xác nhận 19 hệ số trùng tham chiếu chính xác. `err_old` và `err_rojas` đo độ lệch nghiệm sau khi ghép cặp với phương pháp direct. Cuối phần tổng kết, hai dòng `old` và `rojas` cho biết ở bao nhiêu trong 120 mẫu phương pháp `direct` nhanh hơn phương pháp tương ứng; đó không phải số mẫu đã chạy.
 
 Gói đã kèm `Doi_chieu\three120.csv` và các bảng đối chứng Rojas. Chỉ chạy lại khi muốn đo trên máy hiện tại hoặc xác minh lại từ đầu; thời gian sẽ khác nhau theo CPU và tải hệ thống.
 
